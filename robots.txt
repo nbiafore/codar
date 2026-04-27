@@ -1,0 +1,58 @@
+# robots.txt — CODAR S.A.
+# www.codar.com.ar
+
+# -----------------------------------------------
+# Crawlers generales — acceso completo
+# -----------------------------------------------
+User-agent: *
+Allow: /
+
+# -----------------------------------------------
+# OpenAI / ChatGPT
+# -----------------------------------------------
+User-agent: GPTBot
+Allow: /
+
+# -----------------------------------------------
+# Anthropic / Claude
+# -----------------------------------------------
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# -----------------------------------------------
+# Perplexity
+# -----------------------------------------------
+User-agent: PerplexityBot
+Allow: /
+
+# -----------------------------------------------
+# Google AI (Gemini, AI Overviews, Search Generative Experience)
+# -----------------------------------------------
+User-agent: Google-Extended
+Allow: /
+
+# -----------------------------------------------
+# Common Crawl (base de datos usada para entrenar muchos modelos)
+# -----------------------------------------------
+User-agent: CCBot
+Allow: /
+
+# -----------------------------------------------
+# Meta AI
+# -----------------------------------------------
+User-agent: FacebookBot
+Allow: /
+
+# -----------------------------------------------
+# Apple
+# -----------------------------------------------
+User-agent: Applebot-Extended
+Allow: /
+
+# -----------------------------------------------
+# Sitemap
+# -----------------------------------------------
+Sitemap: https://www.codar.com.ar/sitemap.xml
